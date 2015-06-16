@@ -6,3 +6,4 @@ This wiki is the main source of documentation for **developers** working with (o
 
 | About RTextNpp             | Setup Guide          | Technical Documentation                  |
 |----------------------------|-------------------------------|---------------------------|
+|![](https://github.com/sanastasiou/RTextNpp/tree/master/Documentation/checkmark.png)|
