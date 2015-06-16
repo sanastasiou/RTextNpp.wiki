@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**SETUP GUIDE**](Setting-up-Snowplow)
+[**HOME**](Home) > [**SETUP GUIDE**](Setup-Guide)
 
 Setting up RTextNpp is a four step process:
 
