@@ -6,4 +6,4 @@ This wiki is the main source of documentation for **developers** working with (o
 
 | About RTextNpp             | Setup Guide          | Technical Documentation                  |
 |----------------------------|-------------------------------|---------------------------|
-|![](https://github.com/sanastasiou/RTextNpp/blob/master/Documentation/images/chart.png)|
+|![](https://github.com/sanastasiou/RTextNpp/blob/master/Documentation/images/users.png)|![](https://github.com/sanastasiou/RTextNpp/blob/master/Documentation/images/tools.png)|![](https://github.com/sanastasiou/RTextNpp/blob/master/Documentation/images/help.png)|
