@@ -1,0 +1,1 @@
+Open source plugin for Notepad++ which provides support for the RText language.
